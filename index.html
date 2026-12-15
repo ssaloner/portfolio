@@ -67,6 +67,13 @@
     .achievement .num { color:var(--gold); font-family:Georgia,serif; font-size:14px; letter-spacing:.1em; }
     .achievement h3 { color:var(--navy); font-size:22px; margin:7px 0 8px; }
     .achievement p { color:var(--muted); font-size:14px; margin:0; }
+    .featured-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .featured-card { background:var(--white); border:1px solid var(--line); padding:28px; }
+    .featured-card .num { color:var(--gold); font-family:Georgia,serif; font-size:14px; letter-spacing:.1em; }
+    .featured-card h3 { color:var(--navy); font-size:24px; margin:8px 0 10px; }
+    .featured-card p { color:var(--muted); font-size:14px; margin:0 0 16px; }
+    .featured-card ol { color:#58636c; font-size:14px; margin:0; padding-left:18px; }
+    .featured-card li { padding:4px 0 4px 3px; }
     .experience { display:grid; grid-template-columns:220px 1fr; gap:40px; padding:28px 0; border-top:1px solid var(--line); }
     .experience:first-of-type { border-top:0; padding-top:0; }
     .date { color:var(--muted); font-size:13px; letter-spacing:.04em; }
@@ -106,7 +113,7 @@
       .section-head { margin-bottom:28px; }
       .expertise-grid { grid-template-columns:1fr 1fr; }
       .metrics { grid-template-columns:1fr 1fr; }
-      .achievement-list, .approach, .education-grid, .contact-grid { grid-template-columns:1fr; }
+      .achievement-list, .featured-grid, .approach, .education-grid, .contact-grid { grid-template-columns:1fr; }
     }
     @media (max-width:440px) {
       .expertise-grid, .metrics { grid-template-columns:1fr; }
@@ -125,7 +132,7 @@
   <div class="wrap nav">
     <a class="brand" href="#top">Sara Saloner</a>
     <nav class="navlinks" aria-label="Main navigation">
-      <a href="#expertise">Expertise</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a href="#expertise">Expertise</a><a href="#impact">Impact</a><a href="#featured">Featured Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -137,6 +144,7 @@
       <h1>Sara Saloner</h1>
       <p class="hero-sub">M&amp;A Integration&nbsp; | &nbsp;Strategic Programs&nbsp; | &nbsp;Business Transformation</p>
       <p class="intro">A strategic programs and integration leader with 20+ years of experience turning complex business priorities into coordinated execution. I bring together cross-functional teams, financial insight, and disciplined program management to advance acquisition transitions, transformation initiatives, and operational performance.</p>
+      <p class="intro">I am also open to Chief of Staff and business operations roles, drawing on years of supporting CFOs and other C-level leaders with executive reporting, presentations, and cross-functional execution.</p>
       <div class="hero-actions">
         <a class="button primary" href="#experience">Explore Experience</a>
         <a class="button" href="mailto:ornasara@gmail.com">Contact Sara</a>
@@ -176,14 +184,41 @@
       <div class="metrics">
         <div class="metric"><strong>8</strong><span>Concurrent Cisco acquisition integration programs</span></div>
         <div class="metric"><strong>$5M</strong><span>Strategic investment portfolio managed at SVB</span></div>
-        <div class="metric"><strong>$1.2B</strong><span>Securitized assets generated at Jack in the Box</span></div>
+        <div class="metric"><strong>$1.2B</strong><span>Raised in the market at Jack in the Box</span></div>
         <div class="metric"><strong>$1B+</strong><span>Revenue business supported at Thermo Fisher</span></div>
       </div>
       <div class="achievement-list">
         <article class="achievement"><div class="num">01 / ACQUISITION INTEGRATION</div><h3>Coordinating eight concurrent transitions</h3><p>At Cisco, led program execution across sales, legal, operations, finance, and technical teams, strengthening visibility into milestones, dependencies, risks, and decisions.</p></article>
-        <article class="achievement"><div class="num">02 / FINANCIAL IMPACT</div><h3>Delivering a major securitization initiative</h3><p>Directed a $500 million asset securitization initiative spanning eight legal entities, more than 30 software applications, and six corporate departments, generating $1.2 billion in securitized assets.</p></article>
+        <article class="achievement"><div class="num">02 / FINANCIAL IMPACT</div><h3>Delivering a major securitization initiative</h3><p>Directed an asset securitization initiative spanning eight legal entities, more than 30 software applications, and six corporate departments, raising $1.2 billion in the market.</p></article>
         <article class="achievement"><div class="num">03 / PORTFOLIO GOVERNANCE</div><h3>Connecting investment to performance</h3><p>Managed a $5 million portfolio of strategic HR investments and transformation initiatives, with prioritization, financial analysis, governance, and executive reporting.</p></article>
         <article class="achievement"><div class="num">04 / FINANCE &amp; INTEGRATION</div><h3>Supporting acquisition outcomes</h3><p>Served as Finance Integration Lead at Thermo Fisher and Eurofins, supporting financial integration, reporting transitions, synergy tracking, forecasting, and business continuity.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Featured Work</div>
+        <div><h2>Turning patterns<br>into planning tools.</h2>
+          <p class="section-lead">Two examples of how I use analysis and AI to make acquisition integration more predictable.</p></div>
+      </div>
+      <div class="featured-grid">
+        <article class="featured-card">
+          <div class="num">01 / ACQUISITION INVESTMENT FRAMEWORK</div>
+          <h3>Resetting the 12-month assumption</h3>
+          <p>While leading eight concurrent integration programs at Cisco, I saw that acquisitions were expected to transition within 12 months but rarely did. I built a framework quantifying the additional expense ranges for 12 to 24 month transitions, giving leadership a more realistic basis for timelines and budgets.</p>
+        </article>
+        <article class="featured-card">
+          <div class="num">02 / AI-ENABLED REPORTING</div>
+          <h3>Using AI with judgment</h3>
+          <p>I use AI to support executive reporting and program tracking, and I used it to help develop the acquisition cost framework. Every output is validated against source data, and the assumptions behind it remain a matter of human judgment.</p>
+          <ol>
+            <li><strong>Spot the pattern:</strong> Look for where plans and reality consistently diverge, then measure the gap instead of working around it.</li>
+            <li><strong>Quantify it:</strong> Translate the pattern into ranges leaders can plan around, so expectations on timelines and budgets are set early.</li>
+            <li><strong>Validate everything:</strong> Use AI to move faster, but check results against source data and apply judgment before anything reaches executives.</li>
+          </ol>
+        </article>
       </div>
     </div>
   </section>
@@ -228,7 +263,7 @@
       <article class="experience">
         <div><div class="company">Jack in the Box</div><div class="role">Strategic Consultant | Project Manager</div><div class="date">Oct 2018 – Nov 2020</div></div>
         <div><h3>Enterprise Programs &amp; Technology Transformation</h3><ul class="clean">
-          <li>Directed a $500 million asset securitization initiative involving eight legal entities, 30+ software applications, and six corporate departments, generating $1.2 billion in securitized assets.</li>
+          <li>Directed an asset securitization initiative involving eight legal entities, 30+ software applications, and six corporate departments, raising $1.2 billion in the market.</li>
           <li>Managed the IT application team, external consultants, vendors, and business stakeholders across concurrent initiatives and ongoing operations.</li>
           <li>Led strategic programs involving operational improvement, enterprise applications, and ERP transformation.</li>
         </ul></div>
@@ -338,7 +373,7 @@
       <div class="section-head">
         <div class="section-kicker">Get in Touch</div>
         <div><h2>Let’s connect.</h2>
-          <p class="section-lead">For executive, strategic programs, M&amp;A integration, program management, and transformation opportunities, I welcome the conversation.</p></div>
+          <p class="section-lead">For executive, Chief of Staff, strategic programs, M&amp;A integration, program management, and transformation opportunities, I welcome the conversation.</p></div>
       </div>
       <div class="contact-grid">
         <div class="contact-item"><span>Email</span><a href="mailto:ornasara@gmail.com">ornasara@gmail.com</a></div>
